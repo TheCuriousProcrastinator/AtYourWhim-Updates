@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>At Your Whim Updates</title></channel></rss><!-- sparkle-signatures:
-edSignature: +LAMakMP2vZP+5cAGPVzhtV4BB/RxrCvR5b02GRnLLazCGJu82lrVgxrC3K8M3syi65jJFVmJi8BOGVs83nXBg==
-length: 438
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>At Your Whim Updates</title><item><title>At Your Whim 1.0</title><pubDate>Sat, 28 Nov 2026 01:15:01 GMT</pubDate><description>Initial macOS release with signed automatic updates.</description><sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/TheCuriousProcrastinator/AtYourWhim-Updates/releases/download/v1.0/AtYourWhim-1.0-macOS-arm64.zip" sparkle:edSignature="G2YIS5egTu6EXjzyItGTVzoEF7UtWeocI9o/WhFAlhCK6JeT1XtZ8nRK+G93siWkbH8uvm1WpZarGoiueQQ2Aw==" length="3832533" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: rigIxTgLWRc1oEBrWjveVt1/Qu+42ELvZ3Bni5wXvnKq7SW7JZdajfD/UPyYSjNXD47gGAW3/lotpjswnK0+BA==
+length: 1076
 -->
